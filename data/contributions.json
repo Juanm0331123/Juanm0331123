@@ -1,23 +1,23 @@
 {
   "username": "Juanm0331123",
   "source": "html",
-  "generated_at": "2026-12-25T17:48:52Z",
+  "generated_at": "2026-12-26T16:52:23Z",
   "range": {
     "start": "2025-12-21",
-    "end": "2026-12-25"
+    "end": "2026-12-26"
   },
-  "total_contributions": 4164,
-  "active_days": 265,
+  "total_contributions": 4165,
+  "active_days": 266,
   "avg_per_active_day": 15.7,
   "current_streak": {
-    "length": 81,
+    "length": 82,
     "start": "2026-10-05",
-    "end": "2026-12-24"
+    "end": "2026-12-25"
   },
   "longest_streak": {
-    "length": 81,
+    "length": 82,
     "start": "2026-10-05",
-    "end": "2026-12-24"
+    "end": "2026-12-25"
   },
   "best_day": {
     "date": "2026-09-17",
@@ -74,7 +74,7 @@
     },
     {
       "month": "2026-12",
-      "total": 348
+      "total": 349
     }
   ],
   "days": [
@@ -1925,6 +1925,11 @@
     },
     {
       "date": "2026-12-25",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-26",
       "count": 0,
       "level": 0
     }
